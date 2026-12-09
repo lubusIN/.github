@@ -33,6 +33,6 @@ jobs:
           fi
 
       - name: Run WordPress Plugin Check
-        uses: wordpress/plugin-check-action@v1
+        uses: wordpress/plugin-check-action@v1.1.9
         with:
           build-dir: ./tmp-build/${{ inputs.plugin-slug }}
